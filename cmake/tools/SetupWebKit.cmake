@@ -214,7 +214,7 @@ endif()
 # Linux amd64 (glibc + musl) and Windows amd64. No baseline variant for
 # arm64 or macOS. Suffix order matches the release asset names:
 # bun-webkit-linux-amd64-musl-baseline-lto.tar.gz
-if(ENABLE_BASELINE AND WEBKIT_ARCH STREQUAL "amd64")
+if(ENABLE_BASELINE AND WEBKIT_ARCH STREQUAL "amd64" AND NOT APPLE)
   set(WEBKIT_SUFFIX "${WEBKIT_SUFFIX}-baseline")
 endif()
 
